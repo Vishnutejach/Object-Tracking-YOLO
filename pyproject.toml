@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "visual-servo-object-tracker"
+version = "0.1.0"
+description = "Real-time object tracking with visual-servo movement commands."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.26",
+  "opencv-python>=4.9",
+  "ultralytics>=8.2",
+  "pyserial>=3.5",
+]
+
+[project.scripts]
+visual-servo-track = "visual_servo_object_tracker.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
